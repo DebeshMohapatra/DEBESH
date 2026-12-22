@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Manager – Ultimate Edition",
+  "description": "Immersive 3D cricket management and broadcast match simulator featuring iconic stadium architectures, animated 3D players, dynamic weather and lighting, layered stadium audio, broadcast cameras, replays, and tactical depth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
